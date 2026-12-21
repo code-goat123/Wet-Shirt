@@ -13,7 +13,7 @@
   <h1>Why does a T-shirt get darker when it's wet?</h1>
   <p>An experience we've all had is when your T-shirt gets wet and it looks darker. But have you ever questioned why? Because when you think about it, it's weird because water is transparent, and if you pour it on a T-shirt, you haven't added any dark substance to it, and you haven't changed the dye either. But still, the shirt becomes darker. And to understand why, we need to understand what happens to the light at a microscopic level.</p>
   <div class="shirt-box">
-    <p>Click or drag on the shirt to splash water on it.</p>
+    <p>Click/drag on the T-shirt to make it wet.</p>
     <p>
       Shirt color:
       <button id="blue">Blue</button>
@@ -25,14 +25,7 @@
   </div>
 
   <h2>What makes things bright or dark?</h2>
-  <p>When you look at a T-shirt, or anything actually, you're not directly seeing what you're looking at. That sounds confusing, but that just means that you're seeing the light that has interacted with it and reached your eyes.</p>
-  <p>When a light hits a material, 3 things can happen:</p>
-  <ul>
-    <li>Reflection. Light bounces off the material.</li>
-    <li>Absorption. The material takes in the light's energy and it usually converts it into heat.</li>
-    <li>Transmission. Light passes through the material.</li>
-  </ul>
-  <p>What would this look like in T-shirts? A white shirt reflects a lot of light, a black shirt absorbs most of it, and a yellow shirt reflects yellow light while absorbing a lot of the other colors. So if water makes the shirt with the same fabric seem darker, it's making it reflect less light back towards our eyes.</p>
+  <p>When you look at a T-shirt, or anything actually, you're not directly seeing what you're looking at. That sounds confusing, but that just means that you're seeing the light that has interacted with it and reached your eyes. When light hits a material, three things can happen. It can get reflected, which means that light bounces off the material. It can get absorbed, which means that the material takes in the light's energy and converts it into something else, usually heat. It can get transmitted, which means that light passes through the material. What would this look like in T-shirts? A white shirt reflects a lot of light, a black shirt absorbs most of it, and a yellow shirt reflects yellow light while absorbing a lot of the other colors. So if water makes the shirt with the same fabric seem darker, it's making it reflect less light back towards our eyes.</p>
 
   <h2>Why does water change reflection?</h2>
   <p>Light travels at different speeds through different materials. For example, light travels faster through air than it does through water. How much light slows down when passing through a material is called its refractive index. Air has a refractive index of almost 1, water has a refractive index of about 1.33, and most fabrics have a refractive index of about 1.53. When light goes from one material to the other, a small part of it bounces back at the boundary which is between them, and the refractive index controls how much bounces back. The bigger the difference, the more light bounces back. A dry T-shirt is mostly made of cotton fibers with small pockets of air between them.</p>
@@ -43,9 +36,8 @@
   <h2>Why is a wet shirt dark?</h2>
   <p>Now when the shirt gets wet, water fills those air pockets in between the cotton fibers. This makes the light go from cotton (1.53) into water (1.33), which is a much smaller difference. Only about 0.5% bounces back at each boundary, which is roughly 9 times less than before. So instead of bouncing back out, the light travels even deeper into the fabric. The deeper that the light goes, the more chances that the dye has to absorb it. This results in less light making it back to our eyes, so the shirt appears darker. And there's one more effect. The thin layer of water that's on the surface can trap light. When light inside the water hits the surface at a steep angle, it reflects back inside instead of leaving. That light goes back into the fabric and it gets another chance to be absorbed.</p>
   <div class="light-box">
-    <p>Tilt of the light: <span id="angle-text">20</span>°</p>
+    <p>Light tilt angle: <span id="angle-text">20</span>°</p>
     <input type="range" id="angle" min="0" max="70" value="20">
-    <p id="result"></p>
     <svg width="400" height="200">
       <rect x="0" y="0" width="400" height="80" fill="#ffffff"></rect>
       <rect x="0" y="80" width="400" height="70" fill="#9cc7ee"></rect>

@@ -44,7 +44,6 @@ document.getElementById("dry").addEventListener("click", function () {
 
 let angleSlider = document.getElementById("angle");
 let angleText = document.getElementById("angle-text");
-let resultText = document.getElementById("result");
 let rayIn = document.getElementById("ray-in");
 let rayOut = document.getElementById("ray-out");
 
@@ -60,11 +59,9 @@ function updateLight() {
     let outAngle = Math.asin(bend);
     rayOut.setAttribute("x2", 200 + 75 * Math.tan(outAngle));
     rayOut.setAttribute("y2", 5);
-    resultText.textContent = "The light escapes into the air.";
   } else {
     rayOut.setAttribute("x2", 200 + 70 * Math.tan(radians));
     rayOut.setAttribute("y2", 150);
-    resultText.textContent = "The light is trapped and bounces back into the shirt.";
   }
 
   angleText.textContent = angle;
