@@ -12,6 +12,17 @@
 <body>
   <h1>Why does a T-shirt get darker when it's wet?</h1>
   <p>An experience we've all had is when your T-shirt gets wet and it looks darker. But have you ever questioned why? Because when you think about it, it's weird because water is transparent, and if you pour it on a T-shirt, you haven't added any dark substance to it, and you haven't changed the dye either. But still, the shirt becomes darker. And to understand why, we need to understand what happens to the light at a microscopic level.</p>
+  <div class="shirt-box">
+    <p>Click or drag on the shirt to splash water on it.</p>
+    <p>
+      Shirt color:
+      <button id="blue">Blue</button>
+      <button id="yellow">Yellow</button>
+      <button id="white">White</button>
+    </p>
+    <div id="shirt" class="blue"></div>
+    <button id="dry">Dry the shirt</button>
+  </div>
 
   <h2>What makes things bright or dark?</h2>
   <p>When you look at a T-shirt, or anything actually, you're not directly seeing what you're looking at. That sounds confusing, but that just means that you're seeing the light that has interacted with it and reached your eyes.</p>
@@ -31,6 +42,21 @@
 
   <h2>Why is a wet shirt dark?</h2>
   <p>Now when the shirt gets wet, water fills those air pockets in between the cotton fibers. This makes the light go from cotton (1.53) into water (1.33), which is a much smaller difference. Only about 0.5% bounces back at each boundary, which is roughly 9 times less than before. So instead of bouncing back out, the light travels even deeper into the fabric. The deeper that the light goes, the more chances that the dye has to absorb it. This results in less light making it back to our eyes, so the shirt appears darker. And there's one more effect. The thin layer of water that's on the surface can trap light. When light inside the water hits the surface at a steep angle, it reflects back inside instead of leaving. That light goes back into the fabric and it gets another chance to be absorbed.</p>
+  <div class="light-box">
+    <p>Tilt of the light: <span id="angle-text">20</span>°</p>
+    <input type="range" id="angle" min="0" max="70" value="20">
+    <p id="result"></p>
+    <svg width="400" height="200">
+      <rect x="0" y="0" width="400" height="80" fill="#ffffff"></rect>
+      <rect x="0" y="80" width="400" height="70" fill="#9cc7ee"></rect>
+      <rect x="0" y="150" width="400" height="50" fill="#c9b79c"></rect>
+      <text x="10" y="25">Air</text>
+      <text x="10" y="105">Water</text>
+      <text x="10" y="180">Shirt</text>
+      <line id="ray-in" x1="0" y1="150" x2="200" y2="80"></line>
+      <line id="ray-out" x1="200" y1="80" x2="0" y2="0"></line>
+    </svg>
+  </div>
 
   <h2>Other applications</h2>
   <p>Also, this isn't something just for fabrics. Wet sand is darker than dry sand, and wet paper gets darker and becomes see-through, and the opposite actually works too. Ice is clear, but crushed ice and snow look white because of all the ice and air boundaries. Ultimately, the water doesn't need to add any color to the shirt to make it darker. And it's just a cool property about refractive indexes causing all our t-shirts to get darker when water gets on them. Thanks for checking the site out!</p>

@@ -7,3 +7,68 @@ body {
   background-color: #d3e8d7;
   color: #0f172a;
 }
+
+button {
+  background-color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  font-family: "Quicksand", sans-serif;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.shirt-box {
+  text-align: center;
+}
+
+#shirt {
+  width: 300px;
+  height: 300px;
+  margin: 0 auto 12px;
+  display: grid;
+  grid-template-columns: repeat(20, 1fr);
+  clip-path: polygon(0% 15%, 30% 0%, 40% 0%, 50% 8%, 60% 0%, 70% 0%, 100% 15%, 88% 35%, 78% 28%, 78% 100%, 22% 100%, 22% 28%, 12% 35%);
+}
+
+.white .patch {
+  background-color: #f4f4f1;
+}
+
+.white .wet {
+  background-color: #c4c4be;
+}
+
+.yellow .patch {
+  background-color: #f2c84b;
+}
+
+.yellow .wet {
+  background-color: #b8922a;
+}
+
+.blue .patch {
+  background-color: #5b8fd6;
+}
+
+.blue .wet {
+  background-color: #345f9c;
+}
+
+.light-box {
+  text-align: center;
+}
+
+#angle {
+  width: 400px;
+  accent-color: #2f6b4f;
+}
+
+svg {
+  border-radius: 8px;
+}
+
+line {
+  stroke: #e07a1f;
+  stroke-width: 4;
+}
